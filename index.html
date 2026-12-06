@@ -159,7 +159,7 @@
         <li><strong>排查企业/教育域（Workspace / .edu）权限与系统时间</strong>：部分高校或公司托管账号在后台禁用了实验性 AI 编程工具；同时请确认本地操作系统已开启自动时间同步，且账号无需二次安全验证（<code>g.co/verifyaccount</code>）。</li>
         <li><strong>遇到高频 <code>429 Quota Exceeded</code> 时合理匹配档位</strong>：免费版或 Gemini Pro（1x）在连续跑多文件 Agent 重构时容易撞滚动额度上限；重度开发建议对比 <strong>Google AI Ultra 5x / 20x</strong>（分别为 Pro 的 5 倍和 20 倍额度）。详见 <a href="https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue">Antigravity 卡加载与 429 全套排障 →</a></li>
       </ol>
-      <div class="note">延伸对照：<a href="https://aiytw.com/guide/gemini-ultra-5x-20x-zenme-xuan">Gemini Pro、Ultra 5x 和 20x 三档额度对比</a> · <a href="https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi">Gemini 学生认证申请指南</a> · <a href="https://aiytw.com/products/gemini">Gemini / 反重力 iOS 渠道 30 天质保说明</a></div>
+      <div class="note">延伸对照：<a href="https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie">Gemini 日区/美区/iOS 三渠道实时对比</a> · <a href="https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini">Google 支付资料清理教程</a> · <a href="https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban">Gemini 订阅没生效/被封排查</a> · <a href="https://aiytw.com/products/gemini-rb">Gemini 日区主入口</a> · <a href="https://aiytw.com/products/gemini-us">美区直充</a> · <a href="https://aiytw.com/products/gemini-ios">iOS 内购（质保 30 天）</a></div>
     </section>
 
     <section class="panel hidden" id="tab-grok">
@@ -171,7 +171,7 @@
         <li><strong>筛选并复制唯一 <code>sso</code> 字段的 Value</strong>：在 Filter 过滤框输入 <code>sso</code>，找到 Name 严格等于 <code>sso</code> 的那一行，完整复制右侧 Value 值。</li>
         <li><strong>核对无关字段不要提供</strong>：<code>cf_clearance</code>、<code>x-userid</code> 等字段无需复制；复制前注意不要混入首尾空格或换行符。详见 <a href="https://aiytw.com/guide/grok-sso-cookie-huoqu-jiaocheng">Grok sso Cookie 完整截图教程 →</a></li>
       </ol>
-      <div class="note">套餐参考：<a href="https://aiytw.com/guide/grok-huiyuan-jiage">Grok Premium ($30) / Super ($100) / Ultra ($200) 价格一览</a> · <a href="https://aiytw.com/guide/grok-huiyuan-goumai">Grok 会员购买与 X / Grok / Cursor 三端权益说明</a> · <a href="https://aiytw.com/products/grok">Grok 代充详情</a></div>
+      <div class="note">套餐与排障参考：<a href="https://aiytw.com/guide/grok-chongzhi-shibai-sso-cookie-cursor-paicha">Grok 充值失败与 sso Cookie / Cursor 权益排查</a> · <a href="https://aiytw.com/guide/grok-huiyuan-jiage">Grok Premium ($30) / Super ($100) / Ultra ($200) 价格一览</a> · <a href="https://aiytw.com/guide/grok-huiyuan-goumai">Grok 会员购买说明</a> · <a href="https://aiytw.com/products/grok">Grok 代充详情</a></div>
     </section>
 
     <section class="panel hidden" id="tab-codex">
@@ -182,13 +182,18 @@
         <li><strong>收不到验证码时切忌短时间反复点重发</strong>：同一号码短时间连续请求超过 3 次会被 OpenAI 临时冷却，建议直接使用合规海外实卡号码完成一次性验证。详见 <a href="https://aiytw.com/guide/chatgpt-zhuomian-shouji-yanzheng-zenme-guo">ChatGPT 桌面端弹出「电话号码是必填项」排查 →</a></li>
         <li><strong>Windows / WSL2 遇到 <code>1455</code> 端口冲突或回调转圈</strong>：直接在终端切换设备码授权绕过本地回调端口：<pre>codex logout &amp;&amp; codex login --device-auth</pre></li>
       </ol>
-      <div class="note">延伸排查：<a href="https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue">OpenAI Codex 403 / 1455 / WSL2 完整排障</a> · <a href="https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma">Codex 接码收不到验证码换号说明</a> · <a href="https://aiytw.com/products/jiema">Codex 美国实卡一次性验证说明</a></div>
+      <div class="note">延伸排查：<a href="https://aiytw.com/guide/chatgpt-pro-100-200-500-zenme-xuan-codex">ChatGPT Pro 100/200/500 怎么选与 Codex 配额</a> · <a href="https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue">OpenAI Codex 403 / 1455 / WSL2 完整排障</a> · <a href="https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma">Codex 接码收不到验证码换号说明</a> · <a href="https://aiytw.com/products/jiema">Codex 美国实卡一次性验证说明</a></div>
     </section>
 
     <section class="panel">
       <h2>2026 主流 AI 会员与排障专题总索引</h2>
       <ul class="dir-grid">
-        <li><a href="https://aiytw.com/guide">阿杨ai源头 · 30 篇完整中文指南总目录</a></li>
+        <li><a href="https://aiytw.com/guide">阿杨ai源头 · 35 篇完整中文指南总目录</a></li>
+        <li><a href="https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie">Gemini 日区 / 美区 / iOS 代充三渠道实时区别</a></li>
+        <li><a href="https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini">Google 支付资料怎么删除（Gemini 充值前必看）</a></li>
+        <li><a href="https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban">Gemini 订阅没生效或被封怎么办？排查清单</a></li>
+        <li><a href="https://aiytw.com/guide/grok-chongzhi-shibai-sso-cookie-cursor-paicha">Grok 充值失败与 sso Cookie / Cursor 权益排查</a></li>
+        <li><a href="https://aiytw.com/guide/chatgpt-pro-100-200-500-zenme-xuan-codex">ChatGPT Pro 100 / 200 / 500 选型与 Codex 对比</a></li>
         <li><a href="https://aiytw.com/guide/chatgpt-claude-gemini-yusanjia-zenme-xuan">2026 AI 御三家（ChatGPT / Claude / Gemini）对比</a></li>
         <li><a href="https://aiytw.com/guide/chatgpt-plus-meiqu-banjia-10-meiyuan-gonglue">ChatGPT Plus 美区半价 $10 攻略与日区 0 元避坑</a></li>
         <li><a href="https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban">ChatGPT Plus 银行卡被拒 6 类 Stripe 原因排查</a></li>
